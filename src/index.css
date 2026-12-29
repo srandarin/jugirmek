@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Manrope', system-ui, -apple-system, sans-serif;
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+}
+
+/* 3D Flip Card Utilities */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.transform-style-3d {
+  transform-style: preserve-3d;
+  -webkit-transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+/* Athletic grid background */
+.bg-athletic-grid {
+  background-size: 36px 36px;
+  background-image:
+    linear-gradient(to right, rgba(17, 24, 39, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(17, 24, 39, 0.04) 1px, transparent 1px);
+}
+
+.dark .bg-athletic-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+}
+
+/* Custom Range Input */
+input[type='range'].athletic-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 10px;
+  border-radius: 9999px;
+  outline: none;
+  cursor: pointer;
+}
+
+input[type='range'].athletic-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 26px;
+  height: 26px;
+  border-radius: 9999px;
+  background: #111827;
+  border: 4px solid #B8FF00;
+  box-shadow: 0 4px 12px rgba(17, 24, 39, 0.3);
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.dark input[type='range'].athletic-slider::-webkit-slider-thumb {
+  background: #B8FF00;
+  border: 4px solid #111827;
+  box-shadow: 0 4px 14px rgba(184, 255, 0, 0.4);
+}
+
+input[type='range'].athletic-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+}
+
+input[type='range'].athletic-slider::-moz-range-thumb {
+  width: 26px;
+  height: 26px;
+  border-radius: 9999px;
+  background: #111827;
+  border: 4px solid #B8FF00;
+  box-shadow: 0 4px 12px rgba(17, 24, 39, 0.3);
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+.dark input[type='range'].athletic-slider::-moz-range-thumb {
+  background: #B8FF00;
+  border: 4px solid #111827;
+}
